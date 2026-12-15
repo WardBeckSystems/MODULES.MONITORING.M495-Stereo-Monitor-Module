@@ -9,4 +9,4 @@ _ESTATE* LOT OF 32 WARD BECK MANUALS WBS M495 M600 N490H MODULES & MORE ~XLNT_
 - Condition: --not specified
 - Link: https://www.ebay.com/itm/146008208126
 
-![M495+M600 - Stereo Monitor Module - 146008208126 - 01.jpg](<M495+M600 - Stereo Monitor Module - 146008208126 - 01.jpg>)
+![M495+M600 - Stereo Monitor Module - 146008208126 - 01.jpg](<146008208126 - 01.jpg>)
