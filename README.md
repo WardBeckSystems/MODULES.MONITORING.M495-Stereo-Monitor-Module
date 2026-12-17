@@ -18,6 +18,8 @@ Ward-Beck Systems M495, 1972|5. Wiki page: [M495 on WBSps.ca](https://wardbecksy
 
 **For sale:** [2 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1975 - M495 - Stereo Monitor Module (2).pdf](MANUALS/1975%20-%20M495%20-%20Stereo%20Monitor%20Module%20(2).pdf) page 2 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
