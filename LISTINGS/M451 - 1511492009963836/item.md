@@ -1,6 +1,6 @@
 # M451+M453A+M479+M490A+M490E+M490EA+M490M+M490N+M495+M497+M498+M625B+R2200 - Talkback Module - 1511492009963836
 
-**LIVE** · CA$1,999 · 2026|59-12-14 · Niagara Falls, ON
+**ENDED** · CA$1,999 · 2026|59-12-14 · Niagara Falls, ON
 
 _Vintage Ward Beck Modules, Console & Power Supplies. 49 Modules Included!_
 
